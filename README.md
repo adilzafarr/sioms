@@ -1,6 +1,6 @@
 # SIOMS - Smart Inventory Order Management System
 
-A comprehensive .NET 9.0 Web API solution for managing inventory, orders, warehouses, and customers with role-based authentication and authorization.
+A comprehensive .NET 9.0 Web API solution for managing inventory, orders, warehouses, and customers with role-based authentication and authorization. This project implements the Repository Design Pattern to ensure a clean, maintainable, and testable data access layer.
 
 ## 🌟 Features
 
