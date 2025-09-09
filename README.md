@@ -45,7 +45,7 @@ SIOMS/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/SIOMS.git
+   git clone https://github.com/adilzafarr/sioms.git
    cd SIOMS
    ```
 
