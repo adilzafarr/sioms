@@ -1,0 +1,16 @@
+.vs
+Database/
+SIOMS.API/bin/
+SIOMS.API/obj/
+
+SIOMS.Data/bin/
+SIOMS.Data/obj/
+
+SIOMS.Models/bin/
+SIOMS.Models/obj/
+
+SIOMS.Services/bin/
+SIOMS.Services/obj/
+
+SIOMS.Utilities/bin/
+SIOMS.Utilities/obj/
